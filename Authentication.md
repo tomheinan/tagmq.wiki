@@ -9,3 +9,13 @@ The tagmq broker authenticates clients by way of a plugin system. The most strai
 ```json
 {"authentication":{...}, "id":"<a guid>"}
 ```
+
+## Servers
+
+```json
+{
+  "id":"<a guid>",
+  "send": ["asdf", "jkl"],
+  "receive": ["foo"]
+}
+```
